@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodieExpress - Food Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="home">
+    <h1>FoodieExpress</h1>
+    <p>Delicious food delivered fast at your doorstep!</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#track">Track Order</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero">
+    Enjoy your favorite meals with just a click!
+  </div>
+
+  <!-- Menu Section -->
+  <div class="container" id="menu">
+    <h2>🍴 Popular Dishes</h2>
+    <div class="menu">
+      <div class="card">
+        <img src="images/pizza.jpg" alt="Pizza">
+        <h3>Cheese Pizza</h3>
+        <p>Cheesy, hot, and fresh from the oven.</p>
+        <button class="btn" onclick="order('Cheese Pizza')">Order Now</button>
+      </div>
+      <div class="card">
+        <img src="images/burger.jpg" alt="Burger">
+        <h3>Classic Burger</h3>
+        <p>Juicy beef patty with fresh toppings.</p>
+        <button class="btn" onclick="order('Classic Burger')">Order Now</button>
+      </div>
+      <div class="card">
+        <img src="images/pasta.jpg" alt="Pasta">
+        <h3>Italian Pasta</h3>
+        <p>Rich and creamy Alfredo sauce pasta.</p>
+        <button class="btn" onclick="order('Italian Pasta')">Order Now</button>
+      </div>
+      <div class="card">
+        <img src="images/sushi.jpg" alt="Sushi">
+        <h3>Fresh Sushi</h3>
+        <p>Authentic Japanese sushi rolls with wasabi.</p>
+        <button class="btn" onclick="order('Fresh Sushi')">Order Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Track Order Section -->
+  <div class="container" id="track">
+    <h2>🚚 Track Your Order</h2>
+    <p>Enter your Order ID below to check the status:</p>
+    <input type="text" id="orderId" placeholder="Enter Order ID">
+    <button class="btn" onclick="trackOrder()">Track</button>
+    <p id="orderStatus"></p>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="container" id="contact">
+    <h2>📞 Contact Us</h2>
+    <p>Email: support@foodieexpress.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Address: Hyderabad, India</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 FoodieExpress. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
